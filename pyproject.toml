@@ -1,0 +1,9 @@
+[project]
+name = "agent-plu"
+version = "0.1.0"
+description = "Agent de recherche et de récupération des documents PLU sur le Géoportail de l'Urbanisme"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mistralai-agents[koyeb]>=1.1.2,<1.2",
+]
